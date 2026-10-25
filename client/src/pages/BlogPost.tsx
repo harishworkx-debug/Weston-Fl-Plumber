@@ -69,8 +69,12 @@ export default function BlogPostPage() {
             </div>
             <h1 style={{ fontSize: "2.2rem", lineHeight: 1.25 }}>{post.title}</h1>
             <p style={{ fontSize: "1.1rem", opacity: 0.9 }}>{post.excerpt}</p>
-            <div style={{ display: "flex", gap: "16px", fontSize: "0.85rem", opacity: 0.8, marginTop: "1rem" }}>
+            <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "12px", fontSize: "0.85rem", opacity: 0.85, marginTop: "1rem" }}>
               <span>By {post.author}</span>
+              <span>·</span>
+              <span style={{ display: "inline-flex", alignItems: "center", gap: "4px", color: "#166534", background: "#dcfce7", padding: "2px 8px", borderRadius: "4px", fontWeight: 600 }}>
+                <ShieldCheck size={13} /> Reviewed by FL Licensed Master Plumber (#CFC1428593)
+              </span>
               <span>·</span>
               <span>{post.date}</span>
               <span>·</span>
@@ -83,6 +87,16 @@ export default function BlogPostPage() {
       <section className="section">
         <div className="container detail-grid">
           <article className="detail-copy">
+            {/* Early Answer Box for Search Query Intent */}
+            <div className="quick-answer-card" style={{ padding: "1.25rem 1.5rem", background: "#f8fafc", border: "1px solid #e2e8f0", borderLeft: "4px solid #2563eb", borderRadius: "8px", marginBottom: "2rem" }}>
+              <div style={{ display: "flex", alignItems: "center", gap: "8px", fontWeight: 700, color: "#1e3a8a", marginBottom: "0.4rem", fontSize: "0.95rem" }}>
+                <CheckCircle size={18} color="#2563eb" /> Quick Answer & Expert Recommendation
+              </div>
+              <p style={{ fontSize: "0.95rem", color: "#334155", margin: 0, lineHeight: 1.6 }}>
+                {post.excerpt} If you need professional diagnosis or urgent repairs in Weston, explore our dedicated <Link href={`/${post.relatedServiceSlug}`} style={{ color: "#2563eb", fontWeight: 700, textDecoration: "underline" }}>{post.relatedServiceTitle}</Link> services.
+              </p>
+            </div>
+
             {post.sections.map((sec, idx) => (
               <div key={idx} className="blog-section mb-8" style={{ marginBottom: "2rem" }}>
                 <h2 style={{ fontSize: "1.4rem", fontWeight: 700, margin: "1.5rem 0 0.75rem 0", color: "#0f172a" }}>
@@ -113,8 +127,8 @@ export default function BlogPostPage() {
                 <a href={PHONE_HREF} className="btn-primary" style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                   <Phone size={16} /> Call {PHONE}
                 </a>
-                <Link href={`/${post.relatedServiceSlug}`} className="text-link" style={{ fontWeight: 600 }}>
-                  Learn about {post.relatedServiceTitle} <ArrowRight size={15} />
+                <Link href={`/${post.relatedServiceSlug}`} className="text-link" style={{ fontWeight: 700 }}>
+                  Schedule {post.relatedServiceTitle} <ArrowRight size={15} />
                 </Link>
               </div>
             </div>

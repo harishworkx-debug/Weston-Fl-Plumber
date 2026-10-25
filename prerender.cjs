@@ -11,7 +11,7 @@ if (!fs.existsSync(TEMPLATE_PATH)) {
 
 const templateHtml = fs.readFileSync(TEMPLATE_PATH, 'utf8');
 
-const PHONE = "754-283-8022";
+const PHONE = "(754) 283-8022";
 const ADDRESS = "2645 Executive Park Drive, Weston, FL 33331";
 const MAP_LINK = "https://maps.app.goo.gl/qDUEhqRhmaQgg3tJ7";
 
@@ -198,7 +198,7 @@ for (const r of routes) {
     <header className="site-header-ssr" style="padding:15px;background:#0d2433;color:#fff;">
       <div style="max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;">
         <a href="/" style="color:#fff;text-decoration:none;font-weight:bold;font-size:1.2rem;">Weston FL Plumber</a>
-        <a href="tel:+17542838022" style="color:#2563eb;background:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-weight:bold;">Call 754-283-8022</a>
+        <a href="tel:+17542838022" style="color:#2563eb;background:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-weight:bold;">Call (754) 283-8022</a>
       </div>
     </header>
     <main style="max-width:1200px;margin:30px auto;padding:0 20px;">
@@ -208,7 +208,7 @@ for (const r of routes) {
         <p><strong>Primary Service Area:</strong> Weston, Florida & surrounding communities.</p>
         <p><strong>License:</strong> State Certified Plumbing Contractor #CFC1428593</p>
         <p><strong>Office:</strong> 2645 Executive Park Drive, Weston, FL 33331</p>
-        <p><strong>24/7 Phone:</strong> <a href="tel:+17542838022">754-283-8022</a></p>
+        <p><strong>24/7 Phone:</strong> <a href="tel:+17542838022">(754) 283-8022</a></p>
       </div>
     </main>
   `;

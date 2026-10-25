@@ -19,7 +19,7 @@ export const servicePages = [
     symptoms: ["Unexplained water pooling on floors or under cabinets", "Sudden drops in water pressure across fixtures", "Unpleasant sewage odors from drains or yard cleanouts", "Visible rust, green corrosion, or pinhole dampness on pipes"],
     causes: "Plumbing systems naturally degrade over time due to mineral buildup, water pressure fluctuations, and general wear and tear on seals and fittings. In Weston, the local climate and water hardness can also accelerate wear on certain components.",
     costFactors: "Pricing depends on the complexity of the diagnosis, the accessibility of the affected pipes, and whether parts can be repaired versus requiring complete replacement. We always provide transparent pricing upfront.",
-    emergencyInfo: "If you have an active leak, locate your main water shutoff valve immediately to minimize damage. Call our team at 754-283-8022 for fast local assistance.",
+    emergencyInfo: "If you have an active leak, locate your main water shutoff valve immediately to minimize damage. Call our team at (754) 283-8022 for fast local assistance.",
     reviewName: "Alejandro"
   },
   { 
@@ -37,7 +37,7 @@ export const servicePages = [
     slug: "emergency-plumber-weston-fl", baseSlug: "emergency-plumber", title: "Emergency Plumber in Weston, FL", short: "Fast 24/7 priority response when a plumbing emergency cannot wait.", icon: Clock3, image: "/assets/emergency.jpg", 
     intro: "Burst pipes, active water leaks flooding floors, overflowing toilets, raw sewage backing up into bathtubs, gas line leaks, or sudden loss of water pressure can escalate into severe property damage within minutes. Weston FL Plumber operates a 24/7 emergency response line dispatched directly from our Weston office at 2645 Executive Park Drive.", 
     benefits: ["Immediate phone guidance for emergency water containment", "Rapid 15–30 minute average arrival across Weston neighborhoods", "State-certified master plumbers equipped for instant mitigation"], 
-    process: ["Call 754-283-8022 immediately upon discovering an active leak or sewage backup", "Receive step-by-step phone instructions to shut off main valves safely", "Our emergency plumber arrives with diagnostic gear and repair supplies", "We isolate the break, perform immediate repairs, and test system safety"],
+    process: ["Call (754) 283-8022 immediately upon discovering an active leak or sewage backup", "Receive step-by-step phone instructions to shut off main valves safely", "Our emergency plumber arrives with diagnostic gear and repair supplies", "We isolate the break, perform immediate repairs, and test system safety"],
     symptoms: ["Active water rapidly pooling on floors, tile, or ceilings", "Raw sewage backing up into tubs, showers, or ground floor drains", "Complete sudden loss of water pressure throughout the home", "Loud banging noises (water hammer) or whistling from supply lines", "Leaking water heater tank dumping water into utility rooms"],
     causes: "Plumbing emergencies in Weston typically stem from high municipal water main pressure spikes rupturing supply lines, thermal expansion stress on water heater tanks, severe main sewer line tree root blockages, or degraded cast iron lateral failures.",
     costFactors: "Emergency plumbing costs reflect immediate dispatch priority, after-hours requirements, and the scale of immediate mitigation needed to protect your home. We provide transparent quotes before starting work.",
@@ -107,7 +107,7 @@ export const servicePages = [
     symptoms: ["Existing water heater tank is over 10 to 12 years old", "Frequent repairs are becoming more expensive than replacement", "Tank shell is visibly rusting, flaking, or seeping moisture", "Upgrading household capacity or converting to continuous tankless gas/electric"],
     causes: "Water heater tanks eventually rust through due to galvanic corrosion and mineral buildup. Replacing an outdated unit prevents sudden tank rupture and reduces monthly energy bills.",
     costFactors: "Installation costs depend on unit capacity, electric vs gas hookups, thermal expansion tank additions, safety pan plumbing, and local municipal permit fees.",
-    emergencyInfo: "If your old tank has burst, call 754-283-8022 for fast-track same-day replacement to restore household hot water safely.",
+    emergencyInfo: "If your old tank has burst, call (754) 283-8022 for fast-track same-day replacement to restore household hot water safely.",
     reviewName: "alex roman"
   },
   { 

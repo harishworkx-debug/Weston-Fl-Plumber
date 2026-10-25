@@ -434,7 +434,7 @@ export function getLocalizedServiceContent(serviceBaseSlug: string, cityOnly: st
         },
         {
           question: `Do you handle middle-of-the-night emergency calls in ${c}?`,
-          answer: `Yes. Our phone line (${prof.name === "Weston, FL" ? "754-283-8022" : "754-283-8022"}) is answered 24 hours a day, 7 days a week by local dispatchers who guide you through shutoff steps while help is on the way.`
+          answer: `Yes. Our phone line (754) 283-8022 is answered 24 hours a day, 7 days a week by local dispatchers who guide you through shutoff steps while help is on the way.`
         },
         {
           question: `What should I do while waiting for the plumber to arrive in ${c}?`,
@@ -677,7 +677,7 @@ export function getLocalizedServiceContent(serviceBaseSlug: string, cityOnly: st
       ],
       causes: `Plumbing challenges in ${c} stem from South Florida water mineral hardness, aging pipe infrastructure in ${prof.housingEra}, and normal mechanical wear on valves and seals.`,
       costFactors: `Transparent pricing upfront with no hidden fees. Diagnostic fees are explained before dispatch.`,
-      emergencyTip: `Call 754-283-8022 for 24/7 priority emergency plumber dispatch to ${c}.`,
+      emergencyTip: `Call (754) 283-8022 for 24/7 priority emergency plumber dispatch to ${c}.`,
       faqs: prof.faqs
     })
   };

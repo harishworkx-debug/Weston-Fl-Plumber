@@ -32,7 +32,7 @@ const getWestonServiceFaqs = (baseSlug: string) => {
     ],
     "emergency-plumber": [
       { q: "What qualifies as a plumbing emergency in Weston FL?", a: "Active pipe ruptures, rapid water accumulation on floors or ceilings, raw sewage backing up into tubs, complete loss of water pressure, or leaking gas/water heaters require immediate emergency plumber dispatch." },
-      { q: "Are emergency plumber Weston FL services available 24/7?", a: "Yes! Our phone line (754-283-8022) is answered 24 hours a day, 7 days a week, 365 days a year. Our technicians dispatch immediately from our Weston office." },
+      { q: "Are emergency plumber Weston FL services available 24/7?", a: "Yes! Our phone line (754) 283-8022 is answered 24 hours a day, 7 days a week, 365 days a year. Our technicians dispatch immediately from our Weston office." },
       { q: "What should I do while waiting for the emergency plumber to arrive in Weston?", a: "Locate your main water shutoff valve on the exterior wall of your home and turn it 90 degrees clockwise. If water is standing near electrical outlets, turn off power at the main breaker." }
     ],
     "plumbing-repair": [

@@ -49,7 +49,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "4. Call a Licensed Emergency Plumber in Weston, FL",
-        body: "Call Weston FL Plumber at 754-283-8022 for 24/7 priority emergency dispatch. Our local technicians arrive equipped with pipe repair sleeves, replacement fittings, and pumping equipment to secure your home quickly."
+        body: "Call Weston FL Plumber at (754) 283-8022 for 24/7 priority emergency dispatch. Our local technicians arrive equipped with pipe repair sleeves, replacement fittings, and pumping equipment to secure your home quickly."
       }
     ],
     faqs: [
@@ -222,8 +222,8 @@ export const blogPosts: BlogPost[] = [
     date: "September 15, 2026",
     readTime: "6 min read",
     author: "Weston FL Plumber Team",
-    relatedServiceSlug: "plumbing-repair-weston-fl",
-    relatedServiceTitle: "Plumbing Repair in Weston, FL",
+    relatedServiceSlug: "residential-plumbing-weston-fl",
+    relatedServiceTitle: "Residential Plumbing in Weston, FL",
     sections: [
       {
         heading: "1. Mineral Hardness Scale Build-Up in Water Heaters",
@@ -319,7 +319,7 @@ export const blogPosts: BlogPost[] = [
     ],
     faqs: [
       { q: "Does hydro-jetting cost more than snake augering?", a: "Hydro-jetting costs slightly more than basic snaking because it uses specialized 3,500 PSI high-pressure equipment to scrub line walls completely clean." },
-      { q: "How can I request a drain cleaning estimate in Weston, FL?", a: "Call Weston FL Plumber at 754-283-8022 or describe your symptoms over the phone for a straightforward upfront estimate." }
+      { q: "How can I request a drain cleaning estimate in Weston, FL?", a: "Call Weston FL Plumber at (754) 283-8022 or describe your symptoms over the phone for a straightforward upfront estimate." }
     ]
   }
 ];
