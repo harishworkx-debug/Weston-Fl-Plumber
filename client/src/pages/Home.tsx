@@ -17,14 +17,27 @@ const problems = [
 ];
 
 const reviews = [
-  { name: "Alejandro", text: "I rarely leave reviews, but the service I received in Savanna deserved one. They were dependable, communicated well, and took the time to make sure our water heater repair was done correctly rather than rushing. Five stars from me!", service: "Water Heater Repair · Weston, FL" },
-  { name: "Nebulxx", text: "After dealing with a recurring drain issue in Weston Hills, I called Weston FL Plumber. They brought camera diagnostic gear, found the exact root cause, and fixed it clean. Knowledgeable and very thorough.", service: "Drain Cleaning · Weston, FL" },
-  { name: "alex roman", text: "One of the best plumbing companies in Weston FL I've worked with. Communication was excellent, showed up on time in Windmill Ranches, and the quality of work was outstanding.", service: "Toilet Repair & Installation · Weston, FL" },
-  { name: "Lorenzo C", text: "We had a midnight emergency leak in Bonaventure. Their emergency plumber in Weston FL responded within 30 minutes, shut off the main, and repaired the burst line smoothly.", service: "Emergency Plumber · Weston, FL" },
-  { name: "michelin star", text: "Called them for leak detection in Tequesta. The plumber was courteous, knowledgeable, pinpointed the hidden wall leak without tearing up our tile, and repaired it efficiently.", service: "Leak Detection · Weston, FL" },
-  { name: "Sophia R", text: "Five-star experience with this local plumbing company in Weston FL. From scheduling to completing our residential plumbing repair, everything was handled professionally.", service: "Plumbing Repair · Weston, FL" },
-  { name: "Maggie Lopez", text: "Best plumbing experience in Weston! My kitchen sink was backing up and turns out my drain needed hydro-jetting. They had the right equipment, made no mess, and were fast.", service: "Drain Cleaning · Weston, FL" },
-  { name: "Tim Flounder", text: "Real deal residential plumber in Weston FL. Took care of our bathroom pipe leak, cleaned up impeccably, and verified everything was leak-free before leaving.", service: "Residential Plumbing · Weston, FL" }
+  { name: "Samantha Messam", text: "Great customer service To fix my bathroom make a good job. Thank you so much for the service.", service: "Bathroom Plumbing · Weston, FL" },
+  { name: "Alter Games", text: "Great customer service to fix the leaking in the bathroom and make a very great job. Highly recommended.", service: "Toilet Repair & Shower Installation · Weston, FL" },
+  { name: "Jordyn Baker", text: "great service fixed my toilet the same day i called and very fast!!!", service: "Toilet Repair · Weston, FL" },
+  { name: "Karen Kain", text: "Great service! They replaced my water heater quickly and professionally. They were friendly, on time, and kept everything clean. Very happy with the work and will be calling them in future for any other work.", service: "Water Heater Replacement · Weston, FL" },
+  { name: "Liz Maria Valdes", text: "Amazing service by the plumber and great price!!", service: "Toilet Repair · Weston, FL" },
+  { name: "Fletcher Aubé", text: "Great plumbing service from start to finish. They quickly identified the source of the plumbing leak and explained what needed to be repaired before starting the work. The pipe repair was done neatly, and everything was tested afterward. Professional, efficient, and easy to work with", service: "Leak Detection & Pipe Repair · Weston, FL" },
+  { name: "Alejandro Martinez", text: "I called in the morning and he came up in two hours. That’s a great service.", service: "Shower Installation · Weston, FL" },
+  { name: "Abhinav Lakkapragada", text: "They fixed our leaking pipe quickly and professionally.", service: "Pipe Leak Repair · Weston, FL" },
+  { name: "sheena legree", text: "Great price and excellent repair service", service: "Plumbing Repair · Weston, FL" },
+  { name: "malek toro", text: "Excellent service! Installed my water heater very quick and efficient!", service: "Water Heater Installation · Weston, FL" },
+  { name: "דן הירשברנד", text: "Professional team wrote great leak detection skills", service: "Leak Detection & Water Heater Installation · Weston, FL" },
+  { name: "Filomene Mangele", text: "Received residential plumbing service at home. The team was courteous, professional, and attentive to the problem", service: "Residential Plumbing · Weston, FL" },
+  { name: "Success Network", text: "The best plumber in town. Awesome guy!!!!", service: "Toilet Repair & Water Heater Installation · Weston, FL" },
+  { name: "Ndome joss Margaret", text: "A damaged drain line was causing recurring drainage problems at my property. The company repaired the affected line using a trenchless method suitable for the situation. The drainage issue was resolved without the extensive excavation I had been concerned about.", service: "Trenchless Drain Line Repair · Weston, FL" },
+  { name: "Andres Rodriguez", text: "Great company to do pex repiping", service: "PEX Repiping · Weston, FL" },
+  { name: "Alex Eduardo", text: "Fixes my kitchen leak", service: "Kitchen Leak Repair · Weston, FL" },
+  { name: "Frozen_ boi", text: "Best plumber I’ve ever hired fair pricing and excellent workmanship.", service: "Plumbing Service · Weston, FL" },
+  { name: "Ronnie El", text: "The best service,and quick response", service: "Emergency Plumbing · Weston, FL" },
+  { name: "Ruben Davis", text: "Great plumber great job and great prices", service: "Leak Detection & Faucet Repair · Weston, FL" },
+  { name: "shmuly baron", text: "This plumber know what hes doing Call him", service: "Toilet Repair · Weston, FL" },
+  { name: "Amy Villegas", text: "Great customer service and excellent work!", service: "Plumbing Service · Weston, FL" }
 ];
 
 function HomeFaq({ q, a }: { q: string; a: string }) { 
@@ -56,8 +69,8 @@ export default function Home() {
   return (
     <>
       <SEO 
-        title="Weston FL Plumber | Local Plumbing & Emergency Repairs" 
-        description="Looking for a reliable plumber in Weston, FL? Explore professional plumbing, drain cleaning, leak detection, and emergency plumbing services. Call today." 
+        title="Plumber in Weston, FL | Weston FL Plumber" 
+        description="Need a plumber in Weston, FL? Weston FL Plumber provides plumbing repairs, drain cleaning, leak detection and water heater services. Call (754) 283-8022." 
         schema={[
           {
             "@context": "https://schema.org",
@@ -131,9 +144,9 @@ export default function Home() {
         <div className="container hero-inner">
           <div className="hero-copy">
             <span className="eyebrow light">Local Plumbing & Emergency Repairs</span>
-            <h1>Trusted Plumber in Weston, FL for Residential Plumbing Services</h1>
+            <h1>Plumbing Services in Weston, FL</h1>
             <p>
-              Looking for a reliable <strong>plumber in Weston, FL</strong>? Weston FL Plumber delivers 24/7 emergency plumbing response, transparent upfront estimates, and master craftsmanship for homes and businesses across Weston. From <strong>drain cleaning</strong> and <strong>leak detection</strong> to <strong>water heater repair</strong> and comprehensive residential plumbing, our licensed team is ready to help.
+              When you need a dependable <strong>plumber in Weston, Florida</strong>, getting the right help matters. Weston FL Plumber provides plumbing services for homeowners and businesses in Weston and surrounding Broward County communities. From clogged drains and leaking pipes to water heater problems and urgent plumbing repairs, our team can help identify the problem and explain the available repair options.
             </p>
             <div className="hero-actions">
               <a className="btn-primary" href={PHONE_HREF}><Phone size={17} /> Call {PHONE} Now</a>
@@ -389,17 +402,18 @@ export default function Home() {
         <div className="container faq-layout">
           <div>
             <span className="eyebrow">Helpful Information</span>
-            <h2>Frequently Asked Plumbing Questions</h2>
+            <h2>Frequently Asked Questions</h2>
             <p>Got a question about a plumbing issue in your Weston home? Speak directly with our team for expert guidance.</p>
             <Link href="/plumber-weston-fl" className="text-link mt-3" style={{ display: "inline-block" }}>
               See all Weston plumbing services <ArrowRight size={16} />
             </Link>
           </div>
           <div className="faq-list">
-            <HomeFaq q="Why is Weston FL Plumber the preferred choice for Weston homeowners?" a="Our main office is right here in Weston at 2645 Executive Park Drive. We provide state-certified (#CFC1428593) master plumbing service, 24/7 emergency dispatch, transparent pricing, and a written 1-year warranty on all recommended repairs." />
-            <HomeFaq q="How quickly can an emergency plumber in Weston, FL respond?" a="Because we are based in Weston, our average arrival time for emergency plumber dispatch in Weston is 15 to 30 minutes." />
-            <HomeFaq q="What are the most common plumbing issues in Weston, FL?" a="Due to South Florida's warm climate and hard municipal water, Weston homes frequently experience water heater sediment scale buildup, slab leaks under post-tension foundations, tree root intrusion in drain lines, and high municipal pressure valve failures." />
-            <HomeFaq q="Do you offer drain cleaning and hydro-jetting in Weston?" a="Yes! We provide complete drain cleaning Weston FL services, including heavy augering, hydro-jetting line clearing, and high-definition video sewer camera inspections." />
+            <HomeFaq q="How do I find a reliable plumber in Weston, FL?" a="Look for a plumbing contractor with verifiable licensing, relevant experience, clear estimates and genuine customer reviews." />
+            <HomeFaq q="Do you offer emergency plumbing services?" a="Contact us to confirm current emergency availability and response times." />
+            <HomeFaq q="Can you help with a hidden water leak?" a="Professional leak detection can help locate leaks behind walls, beneath floors and in underground plumbing lines." />
+            <HomeFaq q="Do you provide water heater repair?" a="Yes, water heater troubleshooting and repair are among the services listed on our website." />
+            <HomeFaq q="What areas do you serve?" a="Weston is our primary service area. Contact us to confirm service availability in nearby Broward County communities." />
           </div>
         </div>
       </section>

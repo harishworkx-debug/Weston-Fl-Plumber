@@ -5,8 +5,8 @@ import { servicePages } from "../data/services";
 import { PHONE, PHONE_HREF, CallButton, SEO, locations, locationSlug, ADDRESS } from "../App";
 import { ServiceCard } from "./Home";
 
-function Faq({ q, a }: { q: string; a: string }) { 
-  const [open, setOpen] = useState(false); 
+function Faq({ q, a }: { q: string; a: string }) {
+  const [open, setOpen] = useState(false);
   return (
     <div className={open ? "faq open" : "faq"}>
       <button onClick={() => setOpen(!open)}>
@@ -15,7 +15,7 @@ function Faq({ q, a }: { q: string; a: string }) {
       </button>
       {open && <p>{a}</p>}
     </div>
-  ); 
+  );
 }
 
 const getWestonServiceFaqs = (baseSlug: string) => {
@@ -97,9 +97,20 @@ export default function ServicePage({ service }: { service: any }) {
 
   return (
     <>
-      <SEO 
-        title={`${service.title} | Licensed Plumber Weston FL`} 
-        description={`${service.short} Premier local plumbing service in Weston, Florida by Weston FL Plumber (#CFC1428593). Call ${PHONE}.`} 
+      <SEO
+        title={{
+          "plumber-weston-fl": "Weston, FL Plumber | Local Plumbing Company",
+          "emergency-plumber-weston-fl": "Emergency Plumber in Weston, FL | Call Now",
+          "drain-cleaning-weston-fl": "Drain Cleaning in Weston, FL | Clogged Drain Help",
+          "leak-detection-weston-fl": "Leak Detection in Weston, FL | Find Hidden Leaks",
+          "sewer-line-repair-weston-fl": "Sewer Line Repair in Weston, FL",
+          "water-heater-repair-weston-fl": "Water Heater Repair in Weston, FL",
+          "water-heater-installation-weston-fl": "Water Heater Installation Weston, FL",
+          "toilet-repair-weston-fl": "Toilet Repair Weston, FL | Plumbing Services",
+          "plumbing-repair-weston-fl": "Plumbing Repair in Weston, FL | Weston FL Plumber",
+          "residential-plumbing-weston-fl": "Residential Plumber Weston, FL"
+        } as Record<string, string>)[service.slug] || `${service.title} | Licensed Plumber Weston FL`} 
+        description={service.slug === "plumber-weston-fl" ? `Looking for a reliable plumber in Weston, FL? Contact Weston FL Plumber for residential plumbing, repairs, drain cleaning, leak detection and more. Call ${PHONE}.` : `${service.short} Premier local plumbing service in Weston, Florida by Weston FL Plumber (#CFC1428593). Call ${PHONE}.`} 
         schema={[
           {
             "@context": "https://schema.org",
@@ -111,9 +122,9 @@ export default function ServicePage({ service }: { service: any }) {
               "name": "Weston",
               "containedInPlace": { "@type": "State", "name": "Florida" }
             },
-            "provider": { 
-              "@type": "LocalBusiness", 
-              "name": "Weston FL Plumber", 
+            "provider": {
+              "@type": "LocalBusiness",
+              "name": "Weston FL Plumber",
               "telephone": PHONE,
               "license": "CFC1428593",
               "address": {
@@ -143,7 +154,7 @@ export default function ServicePage({ service }: { service: any }) {
               "acceptedAnswer": { "@type": "Answer", "text": faq.a }
             }))
           }
-        ]} 
+        ]}
       />
 
       <div className="subpage-hero">
@@ -173,7 +184,7 @@ export default function ServicePage({ service }: { service: any }) {
             <h2>Professional {service.title} by Local Weston Specialists</h2>
             <p>{service.intro}</p>
             <p>Every property in Weston has its own layout, fixtures, access points, and history. Operating directly from our main office at 2645 Executive Park Drive, our licensed plumbers bring dedicated diagnostic equipment, upfront transparent pricing, and meticulous care to every home in Weston, Florida.</p>
-            
+
             <div className="benefit-list">
               {service.benefits.map((item: string) => (
                 <div key={item}>
@@ -193,7 +204,7 @@ export default function ServicePage({ service }: { service: any }) {
 
               <h3>What Causes This in Weston Homes?</h3>
               <p>{service.causes}</p>
-              
+
               <h3>Cost Factors in Weston, FL</h3>
               <p>{service.costFactors}</p>
 
@@ -259,7 +270,7 @@ export default function ServicePage({ service }: { service: any }) {
             </div>
             <Link href="/#services" className="text-link">View all services <ArrowRight size={16} /></Link>
           </div>
-          
+
           <div className="related-grid">
             {related.map(item => (
               <ServiceCard key={item.slug} service={item} />

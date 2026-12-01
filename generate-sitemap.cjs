@@ -32,12 +32,6 @@ for (const service of services) {
 for (const location of locations) {
   sitemap += `  <url><loc>https://www.westonflplumber.com/plumber-${locationSlug(location)}</loc><lastmod>${lastmodDate}</lastmod><priority>0.8</priority></url>\n`;
 }
-for (const location of locations) {
-  for (const service of services) {
-    if (service === 'plumber') continue; // Avoid duplicate /plumber-{location} entry
-    sitemap += `  <url><loc>https://www.westonflplumber.com/${service}-${locationSlug(location)}</loc><lastmod>${lastmodDate}</lastmod><priority>0.7</priority></url>\n`;
-  }
-}
 sitemap += '</urlset>\n';
 
 fs.writeFileSync('client/public/sitemap.xml', sitemap);

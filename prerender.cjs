@@ -49,9 +49,9 @@ const routes = [];
 // 1. Core pages
 routes.push({
   path: "",
-  title: "Weston FL Plumber | Local Plumbing & Emergency Repairs",
-  description: "Looking for a reliable plumber in Weston, FL? Explore professional plumbing, drain cleaning, leak detection, and emergency plumbing services. Call today.",
-  h1: "Trusted Plumber in Weston, FL for Residential Plumbing Services",
+  title: "Plumber in Weston, FL | Weston FL Plumber",
+  description: "Need a plumber in Weston, FL? Weston FL Plumber provides plumbing repairs, drain cleaning, leak detection and water heater services. Call (754) 283-8022.",
+  h1: "Plumbing Services in Weston, FL",
   schema: {
     "@context": "https://schema.org",
     "@type": "Plumber",
@@ -122,13 +122,39 @@ for (const art of blogArticles) {
   });
 }
 
+const serviceSeoTitles = {
+  "plumber-weston-fl": "Weston, FL Plumber | Local Plumbing Company",
+  "emergency-plumber-weston-fl": "Emergency Plumber in Weston, FL | Call Now",
+  "drain-cleaning-weston-fl": "Drain Cleaning in Weston, FL | Clogged Drain Help",
+  "leak-detection-weston-fl": "Leak Detection in Weston, FL | Find Hidden Leaks",
+  "sewer-line-repair-weston-fl": "Sewer Line Repair in Weston, FL",
+  "water-heater-repair-weston-fl": "Water Heater Repair in Weston, FL",
+  "water-heater-installation-weston-fl": "Water Heater Installation Weston, FL",
+  "toilet-repair-weston-fl": "Toilet Repair Weston, FL | Plumbing Services",
+  "plumbing-repair-weston-fl": "Plumbing Repair in Weston, FL | Weston FL Plumber",
+  "residential-plumbing-weston-fl": "Residential Plumber Weston, FL"
+};
+
+const serviceH1s = {
+  "plumber-weston-fl": "Your Local Plumber in Weston, FL",
+  "emergency-plumber-weston-fl": "Emergency Plumbing Services in Weston, FL",
+  "drain-cleaning-weston-fl": "Professional Drain Cleaning in Weston, FL",
+  "leak-detection-weston-fl": "Leak Detection Services in Weston, FL",
+  "sewer-line-repair-weston-fl": "Sewer Line Repair Services in Weston, FL",
+  "water-heater-repair-weston-fl": "Water Heater Repair Services in Weston, FL",
+  "plumbing-repair-weston-fl": "Plumbing Repair Services in Weston, FL"
+};
+
 // 2. Weston service pages
 for (const s of services) {
+  const desc = s.slug === "plumber-weston-fl"
+    ? `Looking for a reliable plumber in Weston, FL? Contact Weston FL Plumber for residential plumbing, repairs, drain cleaning, leak detection and more. Call ${PHONE}.`
+    : `${s.short} Premier local plumbing service in Weston, Florida by Weston FL Plumber (#CFC1428593). Call ${PHONE}.`;
   routes.push({
     path: s.slug,
-    title: `${s.title} | Licensed Plumber Weston FL`,
-    description: `${s.short} Premier local plumbing service in Weston, Florida by Weston FL Plumber (#CFC1428593). Call ${PHONE}.`,
-    h1: s.title,
+    title: serviceSeoTitles[s.slug] || `${s.title} | Licensed Plumber Weston FL`,
+    description: desc,
+    h1: serviceH1s[s.slug] || s.title,
     schema: { "@context": "https://schema.org", "@type": "Service", "name": s.title, "areaServed": "Weston, Florida" }
   });
 }
@@ -145,24 +171,6 @@ for (const loc of locations) {
     h1: `Plumber in ${loc}`,
     schema: { "@context": "https://schema.org", "@type": "LocalBusiness", "name": "Weston FL Plumber", "areaServed": loc }
   });
-}
-
-// 4. Service-Location pages
-for (const loc of locations) {
-  const city = loc.replace(", FL", "");
-  for (const s of services) {
-    if (s.baseSlug === "plumber") continue;
-    const p = `${s.baseSlug}-${locationSlug(loc)}`;
-    const title = `${s.title.replace("Weston", city)} | Weston FL Plumber`;
-    const desc = `${s.short.replace("Weston", city)} Local plumbing service in ${loc}. Call ${PHONE}.`;
-    routes.push({
-      path: p,
-      title: title,
-      description: desc,
-      h1: s.title.replace("Weston", city),
-      schema: { "@context": "https://schema.org", "@type": "Service", "name": s.title.replace("Weston", city), "areaServed": loc }
-    });
-  }
 }
 
 console.log(`Pre-rendering ${routes.length} static routes for technical SEO & crawlers...`);
