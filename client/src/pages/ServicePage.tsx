@@ -95,66 +95,68 @@ export default function ServicePage({ service }: { service: any }) {
   const review = getReviewData(service.reviewName);
   const westonFaqs = getWestonServiceFaqs(service.baseSlug);
 
+  const serviceSeoTitles: Record<string, string> = {
+    "plumber-weston-fl": "Weston, FL Plumber | Local Plumbing Company",
+    "emergency-plumber-weston-fl": "Emergency Plumber in Weston, FL | Call Now",
+    "drain-cleaning-weston-fl": "Drain Cleaning in Weston, FL | Clogged Drain Help",
+    "leak-detection-weston-fl": "Leak Detection in Weston, FL | Find Hidden Leaks",
+    "sewer-line-repair-weston-fl": "Sewer Line Repair in Weston, FL",
+    "water-heater-repair-weston-fl": "Water Heater Repair in Weston, FL",
+    "water-heater-installation-weston-fl": "Water Heater Installation Weston, FL",
+    "toilet-repair-weston-fl": "Toilet Repair Weston, FL | Plumbing Services",
+    "plumbing-repair-weston-fl": "Plumbing Repair in Weston, FL | Weston FL Plumber",
+    "residential-plumbing-weston-fl": "Residential Plumber Weston, FL"
+  };
+
   return (
     <>
       <SEO
-        title={{
-          "plumber-weston-fl": "Weston, FL Plumber | Local Plumbing Company",
-          "emergency-plumber-weston-fl": "Emergency Plumber in Weston, FL | Call Now",
-          "drain-cleaning-weston-fl": "Drain Cleaning in Weston, FL | Clogged Drain Help",
-          "leak-detection-weston-fl": "Leak Detection in Weston, FL | Find Hidden Leaks",
-          "sewer-line-repair-weston-fl": "Sewer Line Repair in Weston, FL",
-          "water-heater-repair-weston-fl": "Water Heater Repair in Weston, FL",
-          "water-heater-installation-weston-fl": "Water Heater Installation Weston, FL",
-          "toilet-repair-weston-fl": "Toilet Repair Weston, FL | Plumbing Services",
-          "plumbing-repair-weston-fl": "Plumbing Repair in Weston, FL | Weston FL Plumber",
-          "residential-plumbing-weston-fl": "Residential Plumber Weston, FL"
-        } as Record<string, string>)[service.slug] || `${service.title} | Licensed Plumber Weston FL`} 
-        description={service.slug === "plumber-weston-fl" ? `Looking for a reliable plumber in Weston, FL? Contact Weston FL Plumber for residential plumbing, repairs, drain cleaning, leak detection and more. Call ${PHONE}.` : `${service.short} Premier local plumbing service in Weston, Florida by Weston FL Plumber (#CFC1428593). Call ${PHONE}.`} 
-        schema={[
-          {
-            "@context": "https://schema.org",
-            "@type": "Service",
-            "name": service.title,
-            "serviceType": service.title,
-            "areaServed": {
-              "@type": "City",
-              "name": "Weston",
-              "containedInPlace": { "@type": "State", "name": "Florida" }
-            },
-            "provider": {
-              "@type": "LocalBusiness",
-              "name": "Weston FL Plumber",
-              "telephone": PHONE,
-              "license": "CFC1428593",
-              "address": {
-                "@type": "PostalAddress",
-                "streetAddress": ADDRESS,
-                "addressLocality": "Weston",
-                "addressRegion": "FL",
-                "postalCode": "33331"
-              }
+      title={serviceSeoTitles[service.slug] || `${service.title} | Licensed Plumber Weston FL`}
+      description={service.slug === "plumber-weston-fl" ? `Looking for a reliable plumber in Weston, FL? Contact Weston FL Plumber for residential plumbing, repairs, drain cleaning, leak detection and more. Call ${PHONE}.` : `${service.short} Premier local plumbing service in Weston, Florida by Weston FL Plumber (#CFC1428593). Call ${PHONE}.`}
+      schema={[
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": service.title,
+          "serviceType": service.title,
+          "areaServed": {
+            "@type": "City",
+            "name": "Weston",
+            "containedInPlace": { "@type": "State", "name": "Florida" }
+          },
+          "provider": {
+            "@type": "LocalBusiness",
+            "name": "Weston FL Plumber",
+            "telephone": PHONE,
+            "license": "CFC1428593",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": ADDRESS,
+              "addressLocality": "Weston",
+              "addressRegion": "FL",
+              "postalCode": "33331"
             }
-          },
-          {
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            "itemListElement": [
-              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.westonflplumber.com/" },
-              { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.westonflplumber.com/services" },
-              { "@type": "ListItem", "position": 3, "name": service.title, "item": `https://www.westonflplumber.com/${service.slug}` }
-            ]
-          },
-          {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": westonFaqs.map(faq => ({
-              "@type": "Question",
-              "name": faq.q,
-              "acceptedAnswer": { "@type": "Answer", "text": faq.a }
-            }))
           }
-        ]}
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.westonflplumber.com/" },
+            { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.westonflplumber.com/services" },
+            { "@type": "ListItem", "position": 3, "name": service.title, "item": `https://www.westonflplumber.com/${service.slug}` }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": westonFaqs.map(faq => ({
+            "@type": "Question",
+            "name": faq.q,
+            "acceptedAnswer": { "@type": "Answer", "text": faq.a }
+          }))
+        }
+      ]}
       />
 
       <div className="subpage-hero">
